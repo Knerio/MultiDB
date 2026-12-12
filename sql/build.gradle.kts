@@ -10,8 +10,8 @@ dependencies {
     implementation("org.postgresql:postgresql:42.7.5")
 
 
-    implementation("org.xerial:sqlite-jdbc:3.49.1.0")
-    testImplementation("org.xerial:sqlite-jdbc:3.49.1.0")
+    implementation("org.xerial:sqlite-jdbc:3.55.0.0")
+    testImplementation("org.xerial:sqlite-jdbc:3.55.0.0")
 
 }
 
